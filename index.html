@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vice Drift 86</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <canvas id="game-canvas"></canvas>
+    <div id="hud">
+        <canvas id="minimap-canvas" width="176" height="176"></canvas>
+        <div id="radio-display"></div>
+        <div id="mission-display"></div>
+        <div id="play-btn"><div class="title-logo">VICE DRIFT 86</div><div class="controls-legend">WASD Drive · SHIFT Nitro · SPACE Drift · E Carjack · R Radio · M Race · N Night</div><div class="play-cta">CLICK TO PLAY</div></div>
+        <div id="speed-display">SPEED: 0</div>
+        <div id="position-display">POS: (0, 0, 0)</div>
+        <div id="wanted-display"></div>
+        <div id="cash-display">$0</div>
+    </div>
+    <script type="module" src="game.js"></script>
+</body>
+</html>
